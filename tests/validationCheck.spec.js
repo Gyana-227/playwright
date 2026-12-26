@@ -1,6 +1,6 @@
 const {test} = require ('@playwright/test');
  const {expect} = require ('@playwright/test');
-test ('MY website Title', async({browser,page}) =>
+test ('MY website Title3', async({browser,page}) =>
 {
 await page.goto("https://rahulshettyacademy.com/client/#/auth/login");
 console.log(await page.title());
@@ -23,6 +23,7 @@ console.log (await page.locator(".card-body b").first().textContent()); // locat
 
 
 }
+
 
 
 
